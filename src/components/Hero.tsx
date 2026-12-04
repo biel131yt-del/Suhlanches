@@ -4,7 +4,7 @@ export function Hero() {
   const scrollToMenu = () => document.querySelector('#cardapio')?.scrollIntoView({ behavior: 'smooth' })
 
   return (
-    <section aria-labelledby="hero-title" className="hero-surface relative flex min-h-[100svh] overflow-hidden md:min-h-[92svh]">
+    <section aria-labelledby="hero-title" className="hero-surface relative flex min-h-[100svh] overflow-hidden md:min-h-svh">
       <div className="absolute inset-0 z-0 bg-[linear-gradient(145deg,#35111b_0%,#6c2534_42%,#27120f_100%)]" />
       <div className="hero-media-fill absolute inset-0 z-[1]" aria-hidden="true" />
       <img src="/images/hero-poster.jpg" alt="" aria-hidden="true" fetchPriority="high" className="hero-poster absolute inset-0 z-[1] h-full w-full object-cover" />
@@ -27,4 +27,3 @@ export function Hero() {
     </section>
   )
 }
-
