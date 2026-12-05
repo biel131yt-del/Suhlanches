@@ -1,5 +1,5 @@
 export type MenuCategory = 'acai' | 'lanches'
-export type MenuGroup = 'A�a�' | 'Lanches' | 'Cachorro-Quente'
+export type MenuGroup = 'Açaí' | 'Lanches' | 'Cachorro-Quente'
 
 export type MenuProduct = {
   id: string
@@ -15,11 +15,11 @@ export const acaiOptions = {
   freeChoices: 3,
   extraPrice: 3,
   fruits: ['Banana', 'Morango'],
-  creams: ['Creme de leitinho', 'Creme de morango', 'Creme de avel�'],
+  creams: ['Creme de leitinho', 'Creme de morango', 'Creme de avelã'],
   complements: [
     'Granola',
-    'Pa�oca',
-    'Leite em p�',
+    'Paçoca',
+    'Leite em pó',
     'Chocolate preto',
     'Chocolate branco',
     'Ovomaltine',
@@ -35,7 +35,7 @@ export const snackExtras = [
   { id: 'ovo', name: 'Ovo', price: 2 },
   { id: 'calabresa', name: 'Calabresa', price: 7 },
   { id: 'frango', name: 'Frango', price: 6 },
-  { id: 'coracao', name: 'Cora��o', price: 8 },
+  { id: 'coracao', name: 'Coração', price: 8 },
   { id: 'bacon', name: 'Bacon', price: 8 },
   { id: 'cebola', name: 'Cebola', price: 3 },
 ] as const
@@ -44,71 +44,70 @@ const commonSnackIngredients = 'queijo, ovo, presunto, salada, maionese caseira,
 
 export const menuProducts: MenuProduct[] = [
   {
-    id: 'acai-300ml', category: 'acai', group: 'A�a�', name: 'Copo 300 ml', price: 17,
-    description: 'A�a� cremoso montado no capricho com direito a 3 complementos gr�tis � sua escolha.',
-    image: '/images/products/acai-300ml.jpg',
+    id: 'acai-300ml', category: 'acai', group: 'Açaí', name: 'Copo 300 ml', price: 17,
+    description: 'Açaí cremoso montado no capricho com direito a 3 complementos grátis à sua escolha.',
+    image: '',
   },
   {
-    id: 'acai-400ml', category: 'acai', group: 'A�a�', name: 'Copo 400 ml', price: 19,
-    description: 'Tamanho ideal para matar a vontade, com direito a 3 complementos gr�tis � sua escolha.',
-    image: '/images/products/acai-400ml.jpg',
+    id: 'acai-400ml', category: 'acai', group: 'Açaí', name: 'Copo 400 ml', price: 19,
+    description: 'Tamanho ideal para matar a vontade, com direito a 3 complementos grátis à sua escolha.',
+    image: '',
   },
   {
-    id: 'acai-500ml', category: 'acai', group: 'A�a�', name: 'Copo 500 ml', price: 22,
-    description: 'O mais pedido! Muito a�a� em camadas com 3 complementos gr�tis � sua escolha.',
-    image: '/images/products/acai-500ml.jpg',
+    id: 'acai-500ml', category: 'acai', group: 'Açaí', name: 'Copo 500 ml', price: 22,
+    description: 'O mais pedido! Muito açaí em camadas com 3 complementos grátis à sua escolha.',
+    image: '',
   },
   {
-    id: 'acai-700ml', category: 'acai', group: 'A�a�', name: 'Copo 700 ml', price: 26,
-    description: 'Cop�o bem servido para quem ama a�a� de verdade, com 3 complementos gr�tis.',
-    image: '/images/products/acai-700ml.jpg',
+    id: 'acai-700ml', category: 'acai', group: 'Açaí', name: 'Copo 700 ml', price: 26,
+    description: 'Copão bem servido para quem ama açaí de verdade, com 3 complementos grátis.',
+    image: '',
   },
   {
     id: 'x-salada', category: 'lanches', group: 'Lanches', name: 'X-Salada', price: 25,
-    description: `P�o, carne, ${commonSnackIngredients}`,
-    image: '/images/products/x-salada.jpg',
+    description: `Pão, carne, ${commonSnackIngredients}`,
+    image: '',
   },
   {
     id: 'x-calabresa', category: 'lanches', group: 'Lanches', name: 'X-Calabresa', price: 26,
-    description: `P�o, calabresa, ${commonSnackIngredients}`,
-    image: '/images/products/x-calabresa.jpg',
+    description: `Pão, calabresa, ${commonSnackIngredients}`,
+    image: '',
   },
   {
     id: 'x-frango', category: 'lanches', group: 'Lanches', name: 'X-Frango', price: 26,
-    description: `P�o, frango, ${commonSnackIngredients}`,
-    image: '/images/products/x-frango.jpg',
+    description: `Pão, frango, ${commonSnackIngredients}`,
+    image: '',
   },
   {
-    id: 'x-fricasse', category: 'lanches', group: 'Lanches', name: 'X-Fricass�', price: 27,
-    description: `P�o, fricass�, ${commonSnackIngredients}`,
-    image: '/images/products/x-fricasse.jpg',
+    id: 'x-fricasse', category: 'lanches', group: 'Lanches', name: 'X-Fricassê', price: 27,
+    description: `Pão, fricassê, ${commonSnackIngredients}`,
+    image: '',
   },
   {
-    id: 'x-coracao', category: 'lanches', group: 'Lanches', name: 'X-Cora��o', price: 30,
-    description: `P�o, cora��o, ${commonSnackIngredients}`,
-    image: '/images/products/x-coracao.jpg',
+    id: 'x-coracao', category: 'lanches', group: 'Lanches', name: 'X-Coração', price: 30,
+    description: `Pão, coração, ${commonSnackIngredients}`,
+    image: '',
   },
   {
     id: 'x-bacon', category: 'lanches', group: 'Lanches', name: 'X-Bacon', price: 30,
-    description: `P�o, bacon, ${commonSnackIngredients}`,
-    image: '/images/products/x-bacon.jpg',
+    description: `Pão, bacon, ${commonSnackIngredients}`,
+    image: '',
   },
   {
     id: 'x-tudo', category: 'lanches', group: 'Lanches', name: 'X-Tudo', price: 43,
-    description: `P�o, bacon, carne, calabresa, cora��o, frango, ${commonSnackIngredients}`,
-    image: '/images/products/x-tudo.jpg',
+    description: `Pão, bacon, carne, calabresa, coração, frango, ${commonSnackIngredients}`,
+    image: '',
   },
   {
     id: 'cachorro-quente-1-salsicha', category: 'lanches', group: 'Cachorro-Quente', name: 'Cachorro-Quente (1 Salsicha)', price: 18,
-    description: `P�o, salsicha, ${commonSnackIngredients}`,
-    image: '/images/products/cachorro-quente-1-salsicha.jpg',
+    description: `Pão, salsicha, ${commonSnackIngredients}`,
+    image: '',
   },
   {
     id: 'cachorro-quente-2-salsichas', category: 'lanches', group: 'Cachorro-Quente', name: 'Cachorro-Quente (2 Salsichas)', price: 20,
-    description: `P�o, 2 salsichas, ${commonSnackIngredients}`,
-    image: '/images/products/cachorro-quente-2-salsichas.jpg',
+    description: `Pão, 2 salsichas, ${commonSnackIngredients}`,
+    image: '',
   },
 ]
-
 
 
