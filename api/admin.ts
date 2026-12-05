@@ -9,7 +9,7 @@ const maxAge = 60 * 60 * 8
 
 function env(name: string) {
   const value = process.env[name]
-  if (!value) throw new Error(`Configura��o ausente: ${name}`)
+  if (!value) throw new Error(`Configuração ausente: ${name}`)
   return value
 }
 
@@ -46,7 +46,7 @@ export default async function handler(request: Request, response: Response) {
     if (action === 'settings' && (request.method === 'GET' || request.method === 'POST')) {
       const session = readSession(request)
       if (!session) {
-        response.status(401).json({ error: 'Sess�o administrativa inv�lida.' })
+        response.status(401).json({ error: 'Sessão administrativa inválida.' })
         return
       }
 
@@ -57,7 +57,7 @@ export default async function handler(request: Request, response: Response) {
 
       const body = (typeof request.body === 'string' ? JSON.parse(request.body) : request.body) as StoreSettings | null
       if (!body || typeof body !== 'object' || Array.isArray(body) || JSON.stringify(body).length > 60000) {
-        response.status(400).json({ error: 'Configura��es inv�lidas.' })
+        response.status(400).json({ error: 'Configurações inválidas.' })
         return
       }
       await writeStoreSettings(body)
@@ -96,10 +96,9 @@ export default async function handler(request: Request, response: Response) {
       return
     }
 
-    response.status(404).json({ error: 'A��o n�o encontrada.' })
+    response.status(404).json({ error: 'Ação não encontrada.' })
   } catch (error) {
     console.error(error)
-    response.status(500).json({ error: 'O painel ainda n�o est� configurado no servidor.' })
+    response.status(500).json({ error: 'O painel ainda não está configurado no servidor.' })
   }
 }
-
